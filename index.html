@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+</head>
+
+<body>
+    <p>Generated Password is: <span id="show-Password"> </span></p>
+    <button onclick="generatePassword()">Generate</button>
+    <script>
+        function generatePassword() {
+            let passwordList = "asdfghjklzxcvbnmqwertyuiopASDFGHJKLPOIUYTREWQAZXCVBNMKL0123456789!@%&*";
+            let password = [];
+
+            for (let i = 0; i <= 6; i++) {  // ✅ declare i properly
+                let randomNumber = Math.floor(Math.random() * passwordList.length);
+                let randomCharacter = passwordList.charAt(randomNumber); // ✅ scoped correctly
+                password.push(randomCharacter);
+            }
+
+            password = password.join("");
+            console.log(password);
+            document.getElementById("show-Password").innerHTML = password;
+        }
+    </script>
+</body>
+
+</html>
+
+</body>
+</html>
